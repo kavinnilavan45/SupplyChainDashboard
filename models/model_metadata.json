@@ -1,0 +1,27 @@
+{
+    "selected_model": "Random Forest",
+    "target": "Actual_Delay",
+    "features": [
+        "Order_Month",
+        "Order_Weekday",
+        "Scheduled_Days",
+        "Number_of_Items",
+        "Number_of_Products",
+        "Number_of_Categories",
+        "Total_Quantity",
+        "Average_Product_Price",
+        "Average_Discount",
+        "Total_Discount",
+        "Average_Discount_Rate",
+        "Shipping_Mode",
+        "Payment_Type",
+        "Customer_Segment",
+        "Market",
+        "Order_Region",
+        "Order_Country"
+    ],
+    "training_orders": 52601,
+    "testing_orders": 13151,
+    "test_start_date": "2017-07-09 23:14:00",
+    "test_end_date": "2018-01-31 23:38:00"
+}
